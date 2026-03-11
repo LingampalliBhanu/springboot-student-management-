@@ -39,6 +39,21 @@ build/
 *.log
 
 # Package files
+=======
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+>>>>>>> b299f70abba53b55e246011b91434c20f43c15b3
 *.jar
 *.war
 *.nar
@@ -48,5 +63,6 @@ build/
 *.rar
 
 # JVM crash logs
+
 hs_err_pid*
 replay_pid*
